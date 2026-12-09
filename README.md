@@ -54,11 +54,11 @@
 
 ## 截图
 
-![AI提示词](prompt.png)
+![AI提示词](https://120.24.170.62/xm-assets/zhifufm/prompt.png)
 
-![支付回调验签代码](code.png)
+![支付回调验签代码](https://120.24.170.62/xm-assets/zhifufm/code.png)
 
-![真实付款成功](payment-success.png)
+![真实付款成功](https://120.24.170.62/xm-assets/zhifufm/payment-success.png)
 
 ## 踩坑记录（都是真实踩过的）
 
